@@ -1,0 +1,30 @@
+ul{
+    border: 2px solid #fff;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+ul li a{
+    position: relative;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #fff;
+    text-decoration:uppercase;
+    padding: 15px;
+}
+ul:hover li a{
+    transform: scale(1.5);
+    opacity: 0.2;
+    filter: blur(15px);
+    background-color: rgb(253, 0, 52);
+}
+ul li a:hover{
+   transform: scale(2);  
+   font-size: 22px;
+   opacity: 1;
+   filter: blur(0);
+   text-decoration: none;
+   color: #fff;
+}
